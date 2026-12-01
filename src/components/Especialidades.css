@@ -1,0 +1,534 @@
+.especialidades-page {
+  max-width: 1200px;
+  margin: auto;
+}
+
+
+/* ENCABEZADO */
+
+.especialidades-header {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  padding: 30px;
+
+  border-radius: 20px;
+
+  margin-bottom: 25px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #4f46e5,
+      #7c3aed,
+      #ec4899
+    );
+
+  color: white;
+
+  box-shadow:
+    0 12px 30px rgba(99, 102, 241, .25);
+}
+
+.especialidades-header span {
+
+  font-size: 12px;
+
+  font-weight: bold;
+
+  letter-spacing: 1px;
+
+  opacity: .9;
+}
+
+.especialidades-header h2 {
+
+  margin: 10px 0;
+
+  font-size: 30px;
+}
+
+.especialidades-header p {
+
+  margin: 0;
+
+  max-width: 600px;
+
+  opacity: .9;
+}
+
+
+/* CONTADOR */
+
+.contador {
+
+  width: 110px;
+  height: 110px;
+
+  border-radius: 50%;
+
+  background: rgba(255,255,255,.18);
+
+  border: 2px solid rgba(255,255,255,.4);
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+}
+
+.contador strong {
+
+  font-size: 35px;
+}
+
+.contador small {
+
+  font-size: 12px;
+}
+
+
+/* BUSCADOR */
+
+.buscador-especialidades {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  background: white;
+
+  border-radius: 30px;
+
+  padding: 5px 18px;
+
+  margin-bottom: 25px;
+
+  box-shadow:
+    0 5px 20px rgba(50,50,100,.1);
+
+  border: 2px solid #eee;
+}
+
+.buscador-especialidades:focus-within {
+
+  border-color: #8b5cf6;
+
+  box-shadow:
+    0 0 0 4px rgba(139,92,246,.1);
+}
+
+.buscador-especialidades input {
+
+  flex: 1;
+
+  border: none;
+
+  outline: none;
+
+  padding: 12px;
+
+  font-size: 15px;
+
+  background: transparent;
+}
+
+
+/* GRID */
+
+.especialidades-grid {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  gap: 20px;
+}
+
+
+/* TARJETA */
+
+.especialidad-card {
+
+  background: white;
+
+  border-radius: 18px;
+
+  padding: 25px;
+
+  border: 2px solid transparent;
+
+  box-shadow:
+    0 7px 25px rgba(50,50,100,.1);
+
+  transition: .3s;
+
+  cursor: pointer;
+}
+
+.especialidad-card:hover {
+
+  transform: translateY(-8px);
+
+  border-color: #a78bfa;
+
+  box-shadow:
+    0 15px 35px rgba(124,58,237,.18);
+}
+
+.especialidad-card.seleccionada {
+
+  border-color: #19c79d;
+
+  box-shadow:
+    0 0 0 4px rgba(25,199,157,.1);
+}
+
+
+/* ICONO */
+
+.icono-especialidad {
+
+  width: 65px;
+
+  height: 65px;
+
+  border-radius: 18px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-size: 30px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #eef2ff,
+      #fce7f3
+    );
+
+  margin-bottom: 15px;
+}
+
+
+/* TEXTO */
+
+.especialidad-card h3 {
+
+  color: #273654;
+
+  margin: 8px 0;
+
+  font-size: 19px;
+}
+
+.especialidad-card p {
+
+  color: #777;
+
+  font-size: 14px;
+
+  line-height: 1.6;
+
+  min-height: 65px;
+}
+
+
+/* FOOTER TARJETA */
+
+.card-footer {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-top: 15px;
+}
+
+.card-footer button {
+
+  border: none;
+
+  background: #eef2ff;
+
+  color: #4f46e5;
+
+  padding: 9px 14px;
+
+  border-radius: 20px;
+
+  font-weight: bold;
+
+}
+
+.card-footer button:hover {
+
+  background: #4f46e5;
+
+  color: white;
+}
+
+.card-footer .btn-eliminar {
+
+  background: #fff1f2;
+
+  color: #e11d48;
+
+  padding: 9px 12px;
+}
+
+.card-footer .btn-eliminar:hover {
+
+  background: #e11d48;
+
+  color: white;
+}
+
+
+/* SELECCIONADA */
+
+.especialidad-seleccionada {
+
+  margin-top: 25px;
+
+  padding: 22px;
+
+  border-radius: 16px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #ecfdf5,
+      #eff6ff
+    );
+
+  border: 2px solid #a7f3d0;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 20px;
+}
+
+.especialidad-seleccionada span {
+
+  font-size: 12px;
+
+  color: #059669;
+
+  font-weight: bold;
+
+  text-transform: uppercase;
+}
+
+.especialidad-seleccionada h3 {
+
+  color: #273654;
+
+  margin: 7px 0;
+}
+
+.especialidad-seleccionada p {
+
+  color: #666;
+
+  margin: 0;
+}
+
+.especialidad-seleccionada button {
+
+  border: none;
+
+  background:
+    linear-gradient(
+      135deg,
+      #10b981,
+      #06b6d4
+    );
+
+  color: white;
+
+  padding: 12px 20px;
+
+  border-radius: 25px;
+
+  font-weight: bold;
+
+  white-space: nowrap;
+}
+
+.especialidad-seleccionada button:hover {
+
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 8px 20px rgba(16,185,129,.3);
+}
+
+
+/* AGREGAR */
+
+.agregar-especialidad {
+
+  margin-top: 30px;
+
+  padding: 25px;
+
+  background: white;
+
+  border-radius: 18px;
+
+  box-shadow:
+    0 7px 25px rgba(50,50,100,.08);
+}
+
+.agregar-especialidad h3 {
+
+  margin: 0;
+
+  color: #4f46e5;
+}
+
+.agregar-especialidad p {
+
+  color: #777;
+
+  font-size: 14px;
+}
+
+.agregar-especialidad form {
+
+  display: flex;
+
+  gap: 10px;
+}
+
+.agregar-especialidad input {
+
+  flex: 1;
+
+  padding: 12px 15px;
+
+  border: 2px solid #e5e7eb;
+
+  border-radius: 10px;
+
+  outline: none;
+}
+
+.agregar-especialidad input:focus {
+
+  border-color: #8b5cf6;
+}
+
+.agregar-especialidad button {
+
+  border: none;
+
+  color: white;
+
+  background:
+    linear-gradient(
+      135deg,
+      #4f46e5,
+      #ec4899
+    );
+
+  padding: 12px 20px;
+
+  border-radius: 10px;
+
+  font-weight: bold;
+}
+
+
+/* SIN RESULTADOS */
+
+.sin-resultados {
+
+  text-align: center;
+
+  padding: 50px;
+
+  background: white;
+
+  border-radius: 18px;
+
+  color: #777;
+}
+
+.sin-resultados div {
+
+  font-size: 45px;
+}
+
+.sin-resultados h3 {
+
+  color: #444;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+  .especialidades-grid {
+
+    grid-template-columns:
+      repeat(2, 1fr);
+
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .especialidades-header {
+
+    flex-direction: column;
+
+    text-align: center;
+
+    gap: 20px;
+
+  }
+
+  .especialidades-grid {
+
+    grid-template-columns: 1fr;
+
+  }
+
+  .especialidad-seleccionada {
+
+    flex-direction: column;
+
+    align-items: flex-start;
+
+  }
+
+  .agregar-especialidad form {
+
+    flex-direction: column;
+
+  }
+
+}

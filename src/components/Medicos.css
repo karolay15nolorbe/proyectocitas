@@ -1,0 +1,252 @@
+.medicos-page {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.medicos-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 24px;
+  padding: 30px;
+  border-radius: 20px;
+  color: white;
+  background: linear-gradient(135deg, #4f46e5, #7c3aed, #ec4899);
+  box-shadow: 0 12px 30px rgba(99, 102, 241, 0.25);
+}
+
+.medicos-header span,
+.medico-seleccionado span {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.medicos-header h2 {
+  margin: 10px 0;
+  color: inherit;
+}
+
+.medicos-header p {
+  max-width: 600px;
+  margin: 0;
+}
+
+.contador-medicos {
+  display: flex;
+  width: 100px;
+  height: 100px;
+  flex: 0 0 auto;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.contador-medicos strong {
+  font-size: 32px;
+}
+
+.filtros-medicos {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.buscador-medico,
+.filtros-medicos select {
+  min-height: 48px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: white;
+}
+
+.buscador-medico {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 10px;
+  padding: 0 14px;
+}
+
+.buscador-medico input {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  background: transparent;
+}
+
+.filtros-medicos select {
+  min-width: 190px;
+  padding: 0 12px;
+}
+
+.medicos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 18px;
+}
+
+.medico-card {
+  padding: 22px;
+  border: 2px solid transparent;
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 7px 25px rgba(50, 50, 100, 0.1);
+  cursor: pointer;
+  transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+}
+
+.medico-card:hover {
+  transform: translateY(-4px);
+  border-color: #a78bfa;
+}
+
+.medico-card.seleccionado {
+  border-color: #19c79d;
+  box-shadow: 0 0 0 3px rgba(25, 199, 157, 0.12);
+}
+
+.foto-medico,
+.avatar-grande {
+  display: grid;
+  place-items: center;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #eef2ff, #fce7f3);
+}
+
+.foto-medico {
+  width: 64px;
+  height: 64px;
+  font-size: 34px;
+}
+
+.info-medico h3 {
+  margin: 16px 0 8px;
+  color: #273654;
+}
+
+.especialidad-medico {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 20px;
+  color: #4f46e5;
+  background: #eef2ff;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.info-medico p {
+  margin: 10px 0;
+  color: #666;
+}
+
+.acciones-medico {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.acciones-medico button,
+.medico-seleccionado > button {
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 10px;
+  color: white;
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  font-weight: 700;
+}
+
+.acciones-medico .eliminar-medico {
+  background: #fff1f2;
+  color: #e11d48;
+}
+
+.sin-medicos {
+  padding: 40px 20px;
+  border-radius: 18px;
+  background: white;
+  color: #777;
+  text-align: center;
+}
+
+.sin-medicos > div {
+  font-size: 40px;
+}
+
+.sin-medicos h3 {
+  color: #444;
+}
+
+.medico-seleccionado {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 24px;
+  padding: 22px;
+  border: 2px solid #a7f3d0;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #ecfdf5, #eff6ff);
+}
+
+.detalle-medico {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.avatar-grande {
+  width: 76px;
+  height: 76px;
+  flex: 0 0 auto;
+  font-size: 42px;
+}
+
+.medico-seleccionado span {
+  color: #059669;
+}
+
+.medico-seleccionado h3 {
+  margin: 6px 0;
+  color: #273654;
+}
+
+.medico-seleccionado p {
+  margin: 4px 0;
+  color: #666;
+}
+
+.medico-seleccionado > button {
+  flex: 0 0 auto;
+  background: linear-gradient(135deg, #10b981, #06b6d4);
+}
+
+@media (max-width: 600px) {
+  .medicos-header,
+  .medico-seleccionado {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+  }
+
+  .contador-medicos {
+    align-self: center;
+  }
+
+  .filtros-medicos {
+    flex-direction: column;
+  }
+
+  .filtros-medicos select {
+    min-height: 48px;
+  }
+
+  .detalle-medico {
+    flex-direction: column;
+  }
+}
